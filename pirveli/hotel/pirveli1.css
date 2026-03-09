@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+.satauri {
+    display: flex;
+    justify-self: center;
+    margin: 50px;
+    
+}
+.logo {
+    margin: 30px;
+    position: absolute;
+}
+.arti {
+    text-align: center;
+}
+.logina {
+    border: 1px solid blue;
+    border-radius: 20px;
+    height: 250px;
+    width: 500px;
+    text-align: center;
+    justify-self: center;
+    margin-top: 60px;
+    padding-top: 15px;
+    background-color: antiquewhite;
+}
+#button {
+    position: relative;
+    
+}

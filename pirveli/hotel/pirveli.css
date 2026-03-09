@@ -1,0 +1,86 @@
+ * {
+    font-family: 'Courier New', Courier, monospace;
+ }
+.sat {
+    text-align: center;
+}
+.menu {
+    position: relative;
+    width: 100%;
+    border: 1px solid rgb(207, 207, 207);
+    border-radius: 10px;
+    background-color: lightgreen;
+}
+li {
+    display: inline-block;
+    margin: 20px;
+    padding: 0px 100px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.asvla {
+    width: 40px;
+    height: 40px;
+    background-color: red;
+    border: 2px solid red;
+    border-radius: 50%;
+    position: fixed;
+    top: 80%;
+    right: 90px;    
+}
+.zemot {
+    position:   relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: red;
+    border: none;
+}
+
+
+
+
+
+
+sdasdasdasdasdadasdadada
+.log {
+    text-align: center;
+}
+.logbox {
+    background: #ffff;
+    width: 360px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.logbox input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+}
+.logbtn {
+    width: 100%;
+    padding: 14px;
+    background: #1877f2;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.forgoten {
+    display: block;
+    margin: 14px 0;
+    color: #1877f2;
+    font-size: 14px;
+    text-decoration: none;
+}
+hr {
+    margin-top: 2px;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+

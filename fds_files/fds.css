@@ -1,0 +1,18 @@
+#satauri {
+    color: green;
+}
+* {
+   background-color:#FAB59E ;
+   font-family: 'Courier New';
+   font-weight: bold;
+   text-align: center;
+}
+#foto {
+    opacity: 0.5;
+}
+#burgermaker{
+  background-image: url('https://png.pngtree.com/thumb_back/fh260/background/20240506/pngtree-spicy-patty-burger-and-sauces-splash-for-food-ad-image_15724904.jpg') !important ;
+  background-size: cover;       /* ფოტო მთლიანად დაეწყოს */
+  background-repeat: no-repeat; /* არ გაიმეოროს */
+  background-position: center;  /* ცენტრში იყოს */
+}

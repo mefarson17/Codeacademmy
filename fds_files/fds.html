@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>start</title>
+        <meta charset="UTF-8">
+        <link href="fds.css" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+             <h1>hello world</h1>  <!-- main heading -->
+        </header>
+       
+        <p id="satauri">hello world i am under to vatar</p>
+        <nav>  <!-- navigation bar (gvexmareba gadaadgilebashi) -->
+           <ul>  <!-- unordered list -->
+            <li><a href="#register">register</a></li>  <!-- link -->
+            <li><a href="https://www.codecademy.com/courses/learn-html/lessons/semantic-html/exercises/header-and-nav">visual</a></li>
+           </ul>
+        </nav>
+        <p>P <strong>this is a paragraph</strong> P</p> <!-- paragraph -->
+        <div id="diva">  <!-- division -->
+            <h2>ratom div?!</h2> <!-- secondary heading -->
+            <p>div kargia elementebis <span>  dasajgufeblad shegvidzlia </span> davamatot nebismieri <em> elementi div-shi </em></p>
+             <!-- span gamoiyeneba teqstis patara nawilis gamosayofad rata calke shevucvalot dizaini -->
+        </div>
+        <div id="didi"> 
+            <h2>abzacebi</h2>
+            <p> Brown bears are not always completely brown. Some can be reddish or yellowish.<br> They have very large, curved claws and huge paws. <br>
+                 Male brown bears are often 30% larger than female brown bears. <br> They can range from 5 feet to 9 feet from head to tail.</p>
+                 <!-- br elementi gamoiyeneba abzacebistvis-->
+        </div>
+        <nav > 
+            <ol>
+                <li><a href="https://www.w3schools.com/html/html_lists.asp">lists</a></li> <!-- lists elementi gamoiyeneba siebistvis -->
+                <li><a href="https://www.w3schools.com/html/html_tables.asp">tables</a></li>
+            </ol>
+        </nav>
+        <br>
+        <div id="foto"> 
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Ours_brun_parcanimalierpyrenees_1.jpg" alt="bear" width="500" height="600"> 
+            <!-- img elementi gamoiyeneba fotobis davalebistvis  -->
+             <br>
+             <!-- <video width="320" height="240" controls>
+                <source src="https://youtu.be/gEbbHlMXE9Y?t=1" type="video/mp4">
+                Your browser does not support the video tag.
+            </video> -->
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/YI9jcv1aovc?si=C6Z-pctZnHAIU67C" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <!-- video elementi gamoiyeneba videobis dasamateblad -->
+        </div>
+        <div id="table"> 
+            <h2>table</h2>
+            <table border="1"> 
+                <!-- table elementi gamoiyeneba cxrilis    dasamateblad -->
+                <tr> <!-- 👉 ჰორიზონტალური ხაზი -->
+                    <th>name</th>  <!-- ეს არის სათაური უჯრა -->
+                    <th>age</th>
+                    <th>city</th>
+                </tr>
+                <tr>
+                    <td>ana</td>  <!-- აქ იწერება ცხრილის მონაცემი
+👉 ჩვეულებრივი უჯრა -->
+                    <td>25</td>
+                    <td>tbilisi</td>
+                </tr>
+                <tr>
+                    <td>beka</td>
+                    <td>30</td>
+                    <td>batumi</td>
+                </tr>
+            </table>
+        </div>
+        <!-- დამატებითი ცხრილი -->
+        <table>
+            
+            <thead>
+                <tr>
+                <th>სახელი</th>
+                <th>საგანი</th>
+                <th>ქულა</th>
+                </tr>
+            </thead>
+            
+            <tbody>
+                <tr>
+                    <td>გიორგი</td>
+                    <td>მათემატიკა</td>
+                    <td>9</td>
+                </tr>
+                <tr>
+                    <td>მარიამი</td>
+                    <td>ფიზიკა</td>
+                    <td>8</td>
+                    </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">საშუალო ქულა</td>
+                    <td>8.5</td>
+                </tr>
+            </tfoot>
+        </table>
+        <br>
+        <div>
+            <form action="start.html" method="get" id="register"> <!-- გეტ არის მონაცემების გადასაცემად სახ და გვარ ხოლო პოსტ პაროლებისთვის -->
+                 <input type="text" name="სახელი" placeholder="შეიყვანეთ თქვენი სახელი">
+                 <br>
+                 <input type="number" name="ასაკი" placeholder="შეიყვანეთ თქვენი ასაკი">
+                    <br>
+                    <button type="submit">გაგზავნა</button>
+            </form>
+            <form action="start.html" method="get"> <!-- action არის მისამართი სადაც მონაცემები გადაეცემა -->
+                <h1>შეიყვანეთ თქვენი მონაცემები</h1>
+                <label for="email">Email:</label>
+                <br>
+                <input type="text" placeholder="Example@gmail.com" name="email" id="email">
+                <br>
+                <label for="password">Password:</label>
+                <br>
+                <input type="password" name="password" placeholder="enter password" id="password">
+                <br>
+                <button type="submit">დადასტურება</button>
+
+            </form>
+            <div id="burgermaker">
+            <form action="paroli.html" method="get">
+                <h1>ააწყვეთ ბურგერი</h1>
+                <br>
+                <label for="xorci">ჩაწერეთ ხორცის სახეობა:</label><!-- label გამოიყენება input-ის ასახსნელად, ეუბნება მომხმარებელს რას უნდა შეიყვანოს -->
+                <input type="text" required name="meta" id="xorci" placeholder="ღორი,საქონელი,ქათამი..." >
+                <br>
+                <label for="raod">პორციის რაოდენობა:</label>
+                <input type="number" required name="amount" id="raod" placeholder=" რაოდენობა" min="1" max="5">
+                <br>
+                <label for="shewva">შეიყვანეთ მომზადების სახეობა:</label>
+                <span>rare</span>
+                <input type="range" name="prepare" required id="shewva" ><!-- input არის ველი, სადაც მომხმარებელი წერს ან ირჩევს მონაცემს -->
+                <span>well done</span>
+                <br>
+                <h3>აირჩიეთ დამატებითი ინგრედიენტები:</h3>
+                
+                <label for="sousi">ყველის სოუსი:</label>
+                <input type="checkbox" name="info" id="sousi">
+                <br>
+                 <label for="pomidori">პომიდორი:</label>
+                <input type="checkbox" name="info" id="pomidori">
+                <br>
+                 <label for="mwnili">მწნილი:</label>
+                <input type="checkbox" name="info" id="mwnili">
+                <br>
+                <h3>აირჩიე სასმელი</h3>
+                <label for="kola">კოლა 250ml:</label>
+                <input type="radio" name="coca" id="kola" >
+                <span>3.5 gel</span><!-- span გამოიყენება პატარა ტექსტის ან ელემენტის გამოსაყოფად, ხაზის გაწყვეტის გარეშე -->
+                <br>
+                <label for="fanta">ფანტა 250ml:</label>
+                <input type="radio" name="coca" id="fanta" >
+                <span>3.5 gel</span>
+                <br>
+                <label for="sprite">სპრაიტი 250ml:</label>
+                <input type="radio" name="coca" id="sprite" >
+                <span> 3.5 gel</span>
+                <br>
+                <h3>აირჩიეთ დესერტი</h3>
+                <label for="desertri" >დესერტი:</label>
+                <br>
+                <select name="desert" id="desert"><!-- select ქმნის ჩამოსაშლელ სიას, საიდანაც მომხმარებელი ერთ ვარიანტს ირჩევს -->
+                    <option value="nothing">       </option>
+                    <option value="cheesecake">ჩიზქეიქი</option><!-- option არის ერთი არჩევანი select ან datalist-ის შიგნით -->
+                     <option value="waffle">ვაფლი</option>
+                      <option value="pechenia">პეჩენია</option>
+                       <option value="cake">კექსი</option>
+                </select>
+                <br>
+                <h3>აირჩიეთ თქვენი ქალაქი</h3>
+                <label for="city ">ქალაქი:</label>
+                <input type="text" required list="qalaq" id="city" name="city"  placeholder="შეიყვანეთ ქალაქი">
+                <span>ქართული შრიფტი</span>
+                <datalist id="qalaq"><!-- datalist ქმნის არჩევანების სიას input-ისთვის, სადაც მომხმარებელს წერა და ძებნა შეუძლია -->
+                    <option value="თბილისი"></option>
+                    <option value="ქუთაისი"></option><!-- option არის ერთი არჩევანი select ან datalist-ის შიგნით -->
+                    <option value="ბათუმი"></option>
+                    <option value="თელავი"></option>
+                    <option value="გორი"></option>
+                    <option value="სამტრედია"></option>
+                    <option value="ზესტაფონი"></option>
+                    <option value="ფოთი"></option>
+                    <option value="საჩხერე"></option>
+                    <option value="ქობულეთი"></option>
+                    <option value="ზუგდიდი"></option>
+                    <option value="მესტია"></option>
+                    <option value="მცხეთა"></option>
+                    <option value="სოხუმი"></option>
+                </datalist>
+                <br>
+                <br>
+                <label for="alegries">ალეგრიები:</label>
+                <input type="text" id="alegries" name="alegries" placeholder="შეიყვანეთ ალეგრიები" required>
+                <br>
+                <br>
+                <label for="com">კომენტარი:</label>
+                <br>
+                <textarea name="comment" id="com" placeholder="დატოვეთ კომენტარი" cols="35" rows="5"></textarea>
+                <br>
+                <footer>
+                    <h3>შეიყვანეთ მობილურის ნომერი</h3>
+                    <label for="mobile">მობილურის ნომერი:</label>
+                    <input type="tel" name="mobile" id="mobile" placeholder="+995 112334567" required pattern="[0-9]{9}">
+                    <br>
+                    <br>
+                </footer> 
+                <button type="submit">დადასტურება</button>
+            </form>
+            </div>
+        </div>
+    </body>
+</html>

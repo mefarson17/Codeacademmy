@@ -1,0 +1,162 @@
+* {
+    margin:0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+.tavi {
+    display: flex;
+    width: 300px;
+    height: 100px;
+    flex-direction: column;
+    margin: 200px 300px 0px ;
+    gap: 10px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+}
+h1{
+    color: blue;
+}
+.foto {
+    display: flex;
+    width: 1000px;
+    height: 300px;
+    margin-top: 50px;
+}
+.prof{
+    padding-top: 5px;
+    position: absolute;
+    margin-left: 300px;
+    margin-top: 20px;
+    height:  195px;
+    width: 155px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: rgb(252, 253, 255);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+.meoreprof{
+    display: flex;
+    padding-top: 5px;
+    position: absolute;
+    margin-left: 500px;
+    margin-top: 20px;
+    height:  195px;
+    width: 155px;
+    text-align: center;
+    border-radius: 10px;
+    background-color: rgb(252, 253, 255);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+.teqsti {
+    align-self: flex-end;
+    padding-top: 10px;
+    position: relative;
+    margin-top: 20px;
+    padding-right: 15px;
+    color: blue;
+}
+.wre{
+    width: 30px;
+    height: 25px;
+    background-color: blue;
+    z-index: 2;
+    text-align: center;
+    border-radius: 50%;
+    color: azure;
+    font-size: larger;
+}
+main {
+    display: flex;
+    height: 700px;
+}
+.log {
+   background-color: whitesmoke;
+   width: 750px;
+   height: 500px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   border-radius: 15px;
+   margin-left: 20px;
+   box-shadow:0 4px 10px rgba(0, 0, 0, 0.25) ;
+   border: none;
+   padding: 20px;
+}
+.logbox {
+    width:650px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: 100% ;
+    grid-template-rows: repeat(5, 25%);
+    
+}
+.ema {
+    grid-area: 2/1/3/2;
+    position: relative;
+    margin: 20px;
+    border-radius: 20px;
+    text-align: start;
+    padding: 20px;
+    height: 20px;
+    border: none;
+    box-shadow:0 4px 10px rgba(0, 0, 0, 0.25) ;
+}
+.pass {
+    grid-area: 1/1/2/2;
+    position: relative;
+    margin: 20px;
+    border-radius: 20px;
+    text-align: start;
+    padding: 20px;
+    height: 20px;
+    border: none;
+    box-shadow:0 4px 10px rgba(0, 0, 0, 0.25) ;
+}
+.logbtn{
+    grid-area:3/1/4/1;
+    width: 600px;
+    height:60px;
+    justify-self: center;
+    color: white;
+    font-size: 30px;
+    font-weight:bold;
+    border-radius: 10px;
+    border: none;
+    box-shadow:0 4px 10px rgba(0, 0, 0, 0.25) ;
+    background-color: blue;
+    cursor: pointer;
+}
+.forgoten {
+    position: absolute;
+    justify-self: center;
+    margin-top: 330px;
+    color: blue;
+    width: 200px;
+}
+hr {
+    position: absolute;
+    width: 550px;
+    margin: 350px 50px;
+    border: none;
+    border-top: 1px solid rgb(59, 56, 56);
+}
+.create {
+    width: 300px;
+    height: 50px;
+    justify-self: center;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: green;
+    border-radius: 10px;
+    border: none;
+    position: absolute;
+    margin: 400px;
+}
+.page {
+    position: relative;
+}
